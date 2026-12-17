@@ -267,7 +267,7 @@ class PortfolioConsolidator:
         invested_total = total_ars - liquidity_total
 
         return ConsolidatedPortfolio(
-            owner_name="ALEJANDRO JOSE ROMAGNOLI",
+            owner_name="JON",
             period_label="Posición Consolidada 2025 / 2026",
             fx_rate_mep=fx_mep,
             fx_rate_ccl=fx_ccl,
