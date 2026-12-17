@@ -190,7 +190,7 @@ class UalaExtractor(BaseExtractor):
             balances.append({
                 "institution": "Ualá Inversiones",
                 "account_type": "Cuenta Comitente",
-                "account_number": "226629310",
+                "account_number": "number9",
                 "currency": "ARS",
                 "balance": total_portfolio_ars,
                 "balance_ars": total_portfolio_ars,
@@ -199,8 +199,8 @@ class UalaExtractor(BaseExtractor):
 
         return {
             "institution": "Ualá Inversiones",
-            "owner": "Alejandro Jose Romagnoli",
-            "account_number": "226629310",
+            "owner": "JON ",
+            "account_number": "number9",
             "balances": balances,
             "holdings": holdings,
             "transactions": transactions,
@@ -217,8 +217,8 @@ class UalaExtractor(BaseExtractor):
         # Returns metadata acknowledging Caja de Valores custody verification
         return {
             "institution": "Caja de Valores",
-            "owner": "ALEJANDRO JOSE ROMAGNOLI",
-            "account_number": "226629310",
+            "owner": "JON",
+            "account_number": "number9",
             "depositante": "0161 - UALA INVERSIONES S.A.U",
             "balances": [],
             "holdings": holdings,
